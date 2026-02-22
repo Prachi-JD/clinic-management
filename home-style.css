@@ -1,0 +1,144 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:100vh;
+  background: linear-gradient(135deg,#6a5af9,#836fff,#a78bfa);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* White Outer Box */
+.main-container{
+  width:95%;
+  height:92vh;
+  background:white;
+  border-radius:30px;
+  padding:20px;
+}
+
+/* Navbar */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:linear-gradient(90deg,#6a5af9,#836fff);
+  padding:12px 30px;
+  border-radius:40px;
+  color:white;
+}
+
+.logo{
+  font-weight:bold;
+  font-size:20px;
+}
+
+.navbar ul{
+  display:flex;
+  list-style:none;
+  gap:40px;
+}
+
+.navbar ul li{
+  cursor:pointer;
+}
+
+.login-btn{
+  background:white;
+  color:#6a5af9;
+  padding:6px 18px;
+  border-radius:20px;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* Hero Section */
+.hero{
+  height:85%;
+  margin-top:20px;
+  border-radius:30px;
+  background: linear-gradient(135deg,#6a5af9,#836fff,#a78bfa);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:60px;
+  color:white;
+}
+
+/* Left Content */
+.left{
+  width:50%;
+}
+
+.left h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.left h3{
+  margin-bottom:20px;
+}
+
+.btn-group{
+  margin:20px 0;
+}
+
+.view-btn{
+  background:white;
+  color:#6a5af9;
+  padding:10px 20px;
+  border:none;
+  border-radius:25px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.book-btn{
+  background:black;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:25px;
+  margin-left:10px;
+  cursor:pointer;
+}
+
+.left h2{
+  margin-top:30px;
+  font-size:28px;
+}
+
+/* Right Image */
+.right{
+  width:40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right img{
+  width:70%;
+  max-height 420px;
+  object-fit: contain;
+
+}
+.nav-left{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.nav-left li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-left li a:hover{
+    color: ddd;
+}

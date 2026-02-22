@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patient Register</title>
+<link rel="stylesheet" href="main-style.css">
+</head>
+<body>
+
+<div class="box" id="register">
+<h3>Patient Register</h3>
+
+<input id="pname" placeholder="Name">
+<input id="page" placeholder="Age">
+<input id="pmobile" placeholder="Mobile">
+
+Date:
+<input id="showDate" readonly>
+
+<select id="session" onchange="loadSlots()">
+<option value="">Select Slot</option>
+<option value="morning">Morning</option>
+<option value="evening">Evening</option>
+</select>
+
+<select id="timeSlot"></select>
+
+<button onclick="book()">Register</button>
+<button onclick="location.href='index.html'">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

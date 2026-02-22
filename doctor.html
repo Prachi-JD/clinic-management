@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Doctor Panel</title>
+<link rel="stylesheet" href="main-style.css">
+</head>
+<body>
+
+<!-- DOCTOR LOGIN -->
+<div class="box" id="docLogin">
+<h3>Doctor Login</h3>
+<input id="u" placeholder="username">
+<input id="p" type="password" placeholder="password">
+<button onclick="login()">Login</button>
+<button onclick="location.href='index.html'">Back</button>
+</div>
+
+<!-- DOCTOR PANEL -->
+<div class="box hidden" id="doctor">
+<h3>Set Availability</h3>
+
+Date:
+<input type="date" id="docDate">
+
+Morning From:
+<input type="time" id="mStart">
+Morning To:
+<input type="time" id="mEnd">
+
+Evening From:
+<input type="time" id="eStart">
+Evening To:
+<input type="time" id="eEnd">
+
+<button onclick="setAvailability()">Save Availability</button>
+<button onclick="clearAll()">Cancel All Appointments</button>
+<button onclick="location.href='index.html'">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
